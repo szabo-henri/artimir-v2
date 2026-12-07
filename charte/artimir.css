@@ -1,0 +1,93 @@
+/*
+ * Artimir — variables de la charte graphique (thème Borne, fond nuit).
+ * Source : charte/tokens.json. Ne jamais écrire un code couleur en dur dans l'interface :
+ * toujours passer par ces variables.
+ * Usage : <link rel="stylesheet" href="charte/artimir.css">
+ */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Work+Sans:wght@400;500;600&display=swap");
+/* Borne hors ligne : télécharger les 3 polices et remplacer l'@import par des @font-face locaux. */
+
+:root {
+  /* Couleurs de marque */
+  --nuit: #0E1220;
+  --or: #CAA228;
+  --or-clair: #E6C45C;
+  --or-fonce: #7A5F0C;
+  --marine: #2D3452;
+  --ivoire: #F6F1E4;
+  --bleu-technique: #4F6AF0;
+
+  /* Rôles (thème Borne) */
+  --fond: var(--nuit);
+  --surface: #1B2034;
+  --surface-haute: var(--marine);
+  --encre: var(--ivoire);
+  --encre-douce: #A9AEBF;
+  --accent: var(--or);
+  --accent-texte: var(--or-clair);
+  --sur-accent: var(--nuit);
+  --trait: var(--marine);
+  --technique: #8A9CF7;
+  --succes: #3FA372;
+  --alerte: #EF5B5B;
+
+  /* Polices */
+  --font-marque: "Cinzel", "Trajan Pro", Georgia, serif;          /* toujours en capitales */
+  --font-impact: "Bebas Neue", "Oswald", Impact, sans-serif;     /* com uniquement, pas sur la borne */
+  --font-texte: "Work Sans", "Segoe UI", Arial, sans-serif;
+
+  /* Tailles de texte, écran 1080 × 1920 vu à 1–1,5 m */
+  --taille-accueil: 120px;
+  --taille-titre-oeuvre: 64px;
+  --taille-sous-titre: 44px;
+  --taille-texte: 34px;
+  --taille-bouton: 36px;
+  --taille-legende: 26px;   /* minimum absolu */
+
+  /* Espacements (grille de 8 px) */
+  --espace-1: 8px;
+  --espace-2: 16px;
+  --espace-3: 24px;
+  --espace-4: 32px;
+  --espace-6: 48px;
+  --espace-8: 64px;   /* marges de l'écran */
+  --espace-12: 96px;
+
+  /* Rayons */
+  --rayon-cadre: 0px;   /* œuvres */
+  --rayon-s: 8px;
+  --rayon-m: 20px;      /* boutons, cartes, bulles */
+  --rayon-rond: 999px;  /* curseur de la main */
+
+  /* Interaction à la main */
+  --cible-min: 160px;
+  --bouton-hauteur: 200px;
+  --curseur-taille: 64px;
+  --lueur-or: 0 0 32px rgba(230, 196, 92, 0.45);
+  --duree-validation: 800ms;
+  --duree-transition: 300ms;
+}
+
+/* Thème Papier (documents, pages claires) : <body data-theme="papier"> */
+[data-theme="papier"] {
+  --fond: var(--ivoire);
+  --surface: #FFFFFF;
+  --surface-haute: #EAE2CF;
+  --encre: #1A1D2B;
+  --encre-douce: #5B6170;
+  --accent-texte: var(--or-fonce);
+  --trait: #D9D0BA;
+  --technique: #3D55D6;
+  --succes: #2E7D55;
+  --alerte: #B42828;
+  --lueur-or: 0 0 0 3px rgba(202, 162, 40, 0.35);
+}
+
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--encre);
+  font-family: var(--font-texte);
+  font-size: var(--taille-texte);
+  line-height: 1.4;
+}

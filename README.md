@@ -11,6 +11,7 @@ La v2 repart de zéro, proprement. La v1 (vérin sur rails, trop lent) n'est pas
 | Dossier | Contenu | Thème du plan |
 |---|---|---|
 | `docs/` | Plan, décisions, protocoles, schémas | Transversal |
+| `charte/` | Charte graphique : couleurs et polices en variables CSS, logos | 3 |
 | `interface/session/` | Moteur de session : accueil, parcours, retour à l'attente | 2 |
 | `interface/ecrans/` | Les écrans affichés (accueil, menu, œuvre, fin) | 3 |
 | `vision/` | Caméra, détection de la main, gestes | 4 |
